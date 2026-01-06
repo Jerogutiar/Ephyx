@@ -1,0 +1,11 @@
+/home/ichenty/Descargas/Ephyx/backend/src/Ephyx.Domain/bin/Debug/net8.0/Ephyx.Domain.deps.json
+/home/ichenty/Descargas/Ephyx/backend/src/Ephyx.Domain/bin/Debug/net8.0/Ephyx.Domain.dll
+/home/ichenty/Descargas/Ephyx/backend/src/Ephyx.Domain/bin/Debug/net8.0/Ephyx.Domain.pdb
+/home/ichenty/Descargas/Ephyx/backend/src/Ephyx.Domain/obj/Debug/net8.0/Ephyx.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/ichenty/Descargas/Ephyx/backend/src/Ephyx.Domain/obj/Debug/net8.0/Ephyx.Domain.AssemblyInfoInputs.cache
+/home/ichenty/Descargas/Ephyx/backend/src/Ephyx.Domain/obj/Debug/net8.0/Ephyx.Domain.AssemblyInfo.cs
+/home/ichenty/Descargas/Ephyx/backend/src/Ephyx.Domain/obj/Debug/net8.0/Ephyx.Domain.csproj.CoreCompileInputs.cache
+/home/ichenty/Descargas/Ephyx/backend/src/Ephyx.Domain/obj/Debug/net8.0/Ephyx.Domain.dll
+/home/ichenty/Descargas/Ephyx/backend/src/Ephyx.Domain/obj/Debug/net8.0/refint/Ephyx.Domain.dll
+/home/ichenty/Descargas/Ephyx/backend/src/Ephyx.Domain/obj/Debug/net8.0/Ephyx.Domain.pdb
+/home/ichenty/Descargas/Ephyx/backend/src/Ephyx.Domain/obj/Debug/net8.0/ref/Ephyx.Domain.dll

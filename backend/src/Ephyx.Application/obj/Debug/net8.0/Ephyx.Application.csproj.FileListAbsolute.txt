@@ -1,0 +1,15 @@
+/home/ichenty/Descargas/Ephyx/backend/src/Ephyx.Application/bin/Debug/net8.0/Ephyx.Application.deps.json
+/home/ichenty/Descargas/Ephyx/backend/src/Ephyx.Application/bin/Debug/net8.0/Ephyx.Application.dll
+/home/ichenty/Descargas/Ephyx/backend/src/Ephyx.Application/bin/Debug/net8.0/Ephyx.Application.pdb
+/home/ichenty/Descargas/Ephyx/backend/src/Ephyx.Application/bin/Debug/net8.0/Ephyx.Domain.dll
+/home/ichenty/Descargas/Ephyx/backend/src/Ephyx.Application/bin/Debug/net8.0/Ephyx.Domain.pdb
+/home/ichenty/Descargas/Ephyx/backend/src/Ephyx.Application/obj/Debug/net8.0/Ephyx.Application.csproj.AssemblyReference.cache
+/home/ichenty/Descargas/Ephyx/backend/src/Ephyx.Application/obj/Debug/net8.0/Ephyx.Application.GeneratedMSBuildEditorConfig.editorconfig
+/home/ichenty/Descargas/Ephyx/backend/src/Ephyx.Application/obj/Debug/net8.0/Ephyx.Application.AssemblyInfoInputs.cache
+/home/ichenty/Descargas/Ephyx/backend/src/Ephyx.Application/obj/Debug/net8.0/Ephyx.Application.AssemblyInfo.cs
+/home/ichenty/Descargas/Ephyx/backend/src/Ephyx.Application/obj/Debug/net8.0/Ephyx.Application.csproj.CoreCompileInputs.cache
+/home/ichenty/Descargas/Ephyx/backend/src/Ephyx.Application/obj/Debug/net8.0/Ephyx.Application.csproj.CopyComplete
+/home/ichenty/Descargas/Ephyx/backend/src/Ephyx.Application/obj/Debug/net8.0/Ephyx.Application.dll
+/home/ichenty/Descargas/Ephyx/backend/src/Ephyx.Application/obj/Debug/net8.0/refint/Ephyx.Application.dll
+/home/ichenty/Descargas/Ephyx/backend/src/Ephyx.Application/obj/Debug/net8.0/Ephyx.Application.pdb
+/home/ichenty/Descargas/Ephyx/backend/src/Ephyx.Application/obj/Debug/net8.0/ref/Ephyx.Application.dll

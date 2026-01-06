@@ -1,0 +1,46 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ephyx-api
+    ports:
+      - "5000:8080"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Production
+      - ConnectionStrings__DefaultConnection=Host=db;Port=5432;Database=ephyx;Username=postgres;Password=postgres123
+      - Jwt__Key=YourSuperSecretKeyForJWTTokenGeneration2024!
+      - Jwt__Issuer=EphyxAPI
+      - Jwt__Audience=EphyxClient
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - ephyx-network
+
+  db:
+    image: postgres:16-alpine
+    container_name: ephyx-db
+    ports:
+      - "5433:5432"
+    environment:
+      - POSTGRES_DB=ephyx
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres123
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: [ "CMD-SHELL", "pg_isready -U postgres -d ephyx" ]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    networks:
+      - ephyx-network
+
+volumes:
+  postgres_data:
+
+
+networks:
+  ephyx-network:
+    driver: bridge
